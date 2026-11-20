@@ -236,7 +236,6 @@ function seleccionarEmpresa(empresaKey) {
     headerEmpresa.classList.remove('oculto');
     panelCampeonatos.classList.remove('oculto');
     
-    // Poblar Campeonatos con Imágenes Desplegables
     const contenedorCamps = document.getElementById('lista-campeonatos');
     contenedorCamps.innerHTML = '';
     
